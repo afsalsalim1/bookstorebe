@@ -108,8 +108,8 @@ exports.buyBook = async (req, res) => {
         buyerMail: buyerMail
       },
 
-      success_url: "http://localhost:5173/payment-success",
-      cancel_url: "http://localhost:5173/payment-cancel"
+      success_url: "hhttps://bookstorefe-one.vercel.app/payment-success",
+      cancel_url: "https://bookstorefe-one.vercel.app//payment-cancel"
     });
 
    
