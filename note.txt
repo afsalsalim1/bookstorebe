@@ -1,0 +1,20 @@
+username:  afsalsalim2004_db_user
+password:  4E74ENfmlHPgls2i
+
+Environment variables are dynamic, named key-value pairs stored outside the source code that configure how software and operating systems run
+
+Dotenv is a lightweight library and utility tool that loads environment variables from a env file into your application's environment (such as process.env in Node.js)
+
+
+bcrypt--for paswword verify
+
+-------------------------------
+                                     MULTER middleware
+Multer: Multer is an npm package commonly used in Node.js applications for handling multipart/form data, particularly for file uploads. It simplifies the process of handling file uploads by providing middleware that can be easily integrated into Express.js applications.
+
+Features of npm multer
+File Uploads: Allows uploading files from client-side forms to the server.
+Middleware: Integrates seamlessly with Express.js middleware, making it easy to handle file uploads within routes.
+File Storage: Provides options for storing uploaded files on the server, such as in-memory storage, disk storage, or using a custom storage engine.
+File Filtering: Supports filtering uploaded files based on file type, size, and other criteria.
+Error Handling: Offers error handling for file uploads, including handling file size limits, invalid file types, and other upload-related errors.
